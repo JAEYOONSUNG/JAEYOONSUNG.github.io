@@ -1,7 +1,7 @@
 ## JAE-YOON SUNG, Ph.D.
 
 **The Novo Nordisk Foundation Center for Biosustainability**  
-**(Biotechnology Research Institute for the Green Transition (BRIGHT),**  
+**Biotechnology Research Institute for the Green Transition (BRIGHT),**  
 **Technical University of Denmark (DTU)**  
 Søltofts Plads, 220, 309F  
 2800 Kgs. Lyngby, Denmark  
@@ -14,7 +14,7 @@ Søltofts Plads, 220, 309F
 ## EDUCATION
 
 - **Post-Doc.** 2027.01-Present  
-  The Novo Nordisk Foundation Center for Biosustainability, Denmark Technical University, Kongens Lyngby, Denmark
+  The Novo Nordisk Foundation Center for Biosustainability, Technical University of Denmark, Kongens Lyngby, Denmark
 
 - **Post-Doc.** 2024.09-2026.12  
   Department of Biotechnology, Yonsei University, Seoul, Korea  
@@ -58,7 +58,7 @@ Søltofts Plads, 220, 309F
 
 *£ These authors contributed equally to this work.*
 
-1.	Sung, J.Y., Lee, M.H., Park, J.S., Kim, H.B., Ganbat, D., Kim, D.G., Cho, H.W., Suh, M.K., Lee, J.S., Lee, S.J., Kim, S.B.\*, and Lee, D.W.\*. (2026) Programmable domestication of thermophilic bacteria through removal of non-canonical defense systems. [_bioRxiv 2026.03.21.173436_](https://doi.org/10.64898/2026.03.21.713436). (_Under revision at Nat. Microbiol_).
+1.	Sung, J.Y., Lee, M.H., Park, J.S., Kim, H.B., Ganbat, D., Kim, D.G., Cho, H.W., Suh, M.K., Lee, J.S., Lee, S.J., Kim, S.B.\*, and Lee, D.W.\*. (2026) Programmable domestication of thermophilic bacteria through removal of non-canonical defense systems. [_bioRxiv 2026.03.21.713436_](https://doi.org/10.64898/2026.03.21.713436). (_Under revision at Nat. Microbiol_).
 2.	Sung, J.Y.£, Kim, J.Y.£, Jin, H.S., Baek, J.H., Kim, Nicole., Song, H.H., Bong, S.H., Lee, Y.J., Kim, B.C., Lee, D.Y.\*, and Lee, D.W.\* (2026) Keratin degradation reflects a starvation survival strategy in _Fervidobacterium islandicum_ AW-1. [_iScience 29(5) 115755_](https://doi.org/10.1016/j.isci.2026.115755).
 3.	Joo, Y.H. £, Sung, J.Y.£, Shin, S.M., Park, S.J., Kim, K.S., Park, K.D., Kim, S.B., and Lee, D.W.\* (2023) A retroaldol reaction prompted the evolvability of a phosphotransferase system for the utilization of a rare sugar. [_Microbiol. Spectr._ 11(2) e03660-22](https://journals.asm.org/doi/10.1128/spectrum.03660-22).
 
