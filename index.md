@@ -1,5 +1,3 @@
-## JAE-YOON SUNG, Ph.D.
-
 **The Novo Nordisk Foundation Center for Biosustainability**  
 **Biotechnology Research Institute for the Green Transition (BRIGHT),**  
 **Technical University of Denmark (DTU)**  
