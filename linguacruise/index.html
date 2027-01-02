@@ -62,6 +62,9 @@ nav a,footer a,.mail{display:inline-flex;align-items:center;min-height:44px}
 a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:3px}
 .en{margin-top:2.7rem;padding-top:1.15rem;border-top:1px solid var(--line);word-break:normal;scroll-margin-top:1rem}
 .en>h2{font-size:1.6rem}
+.en>h2+section{margin-top:0}
+.en [lang=ko]{word-break:keep-all}
+#contact{scroll-margin-top:1rem}
 footer{margin-top:2.7rem;padding-top:1.15rem;border-top:1px solid var(--line)}
 footer p{flex-basis:100%;font-size:.9375rem;color:var(--quiet)}
 @media print{body{background:white;color:black;font-size:11pt}main{padding:0}h1,h2,h3{break-after:avoid}section{break-inside:avoid}nav{display:none}p,li,b,a{color:black!important}}
