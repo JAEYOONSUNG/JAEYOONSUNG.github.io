@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>LinguaCruise - Safari 웹페이지 번역 앱 사용 방법과 문의</title>
+<meta name="description" content="Safari에서 외국어 웹페이지를 번역하는 iPhone·iPad 앱 LinguaCruise의 지원 페이지입니다. 확장 프로그램 켜기, 번역이 안 될 때, 온라인 번역, 화면 번역 단축어와 문의 방법을 안내합니다.">
+<link rel="canonical" href="https://jaeyoonsung.github.io/linguacruise/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LinguaCruise">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="LinguaCruise - Safari 웹페이지 번역 앱 사용 방법과 문의">
+<meta property="og:description" content="Safari에서 외국어 웹페이지를 번역하는 iPhone·iPad 앱 LinguaCruise의 사용 방법과 문의">
+<meta property="og:url" content="https://jaeyoonsung.github.io/linguacruise/">
+<meta property="og:image" content="https://jaeyoonsung.github.io/linguacruise/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LinguaCruise. 온 세상을 내 언어로.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://jaeyoonsung.github.io/linguacruise/#page","url":"https://jaeyoonsung.github.io/linguacruise/","name":"LinguaCruise - Safari 웹페이지 번역 앱 사용 방법과 문의","inLanguage":["ko","en"],"dateModified":"2027-01-02","about":{"@id":"https://jaeyoonsung.github.io/linguacruise/#app"}},
+{"@type":"MobileApplication","@id":"https://jaeyoonsung.github.io/linguacruise/#app","name":"LinguaCruise","description":"Safari에서 외국어 웹페이지를 제자리에서 번역하는 iPhone·iPad 앱","operatingSystem":"iOS 26, iPadOS 26","applicationCategory":"UtilitiesApplication","inLanguage":"ko","image":"https://jaeyoonsung.github.io/linguacruise/icon.png","isAccessibleForFree":true}
+]}
+</script>
+<style>
+:root{color-scheme:light dark;--ink:#121e31;--copy:#35445b;--quiet:#536079;--accent:#105ac8;--line:#d8dfea;--bg:#fcfdff}
+@media(prefers-color-scheme:dark){:root{--bg:#151920;--ink:#f7f9fc;--copy:#d2d9e6;--quiet:#b0bdd1;--accent:#91bfff;--line:#394458}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:400 1.0625rem/1.8 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+main{max-width:46rem;margin:auto;padding:clamp(2rem,8vw,5.5rem) clamp(1.25rem,5vw,2rem)}
+h1,h2,h3,p,ul,ol{margin:0}
+header{border-bottom:1px solid var(--line);padding-bottom:1.15rem}
+header img{display:block;width:4rem;height:4rem;margin-bottom:1.15rem}
+.kicker{color:var(--accent);font-weight:600;font-size:1rem}
+h1{line-height:1.23;font-size:clamp(1.875rem,6vw,2.75rem);letter-spacing:-.04em;margin:.7rem 0}
+.lead{font-size:1.18rem;line-height:1.68;letter-spacing:-.015em;margin-top:1.5rem;font-weight:500}
+nav,footer{display:flex;flex-wrap:wrap;gap:0 1.75rem}
+nav{margin-top:1.15rem}
+section{margin-top:2.3rem}
+h2{font-size:1.29rem;font-weight:650;line-height:1.42;letter-spacing:-.023em}
+h3{font-size:1.0625rem;font-weight:650;line-height:1.68;margin-top:1.15rem}
+section p,li{color:var(--copy)}
+section p,ul,ol{margin-top:.55rem}
+ul,ol{list-style:none;padding:0;counter-reset:step}
+li{position:relative;padding-left:1.75rem}
+li+li{margin-top:.55rem}
+li::before{position:absolute;left:0;color:var(--quiet)}
+ul>li::before{content:"";top:.8rem;width:.375rem;height:.375rem;border-radius:50%;background:currentColor}
+ol>li{counter-increment:step}
+ol>li::before{content:counter(step) ".";font-variant-numeric:tabular-nums}
+b{font-weight:600;color:var(--ink)}
+.n{display:inline-block}
+a{color:var(--accent);text-underline-offset:.24em;font-weight:500}
+nav a,footer a,.mail{display:inline-flex;align-items:center;min-height:44px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:3px}
+.en{margin-top:2.7rem;padding-top:1.15rem;border-top:1px solid var(--line);word-break:normal;scroll-margin-top:1rem}
+.en>h2{font-size:1.6rem}
+footer{margin-top:2.7rem;padding-top:1.15rem;border-top:1px solid var(--line)}
+footer p{flex-basis:100%;font-size:.9375rem;color:var(--quiet)}
+@media print{body{background:white;color:black;font-size:11pt}main{padding:0}h1,h2,h3{break-after:avoid}section{break-inside:avoid}nav{display:none}p,li,b,a{color:black!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="icon.png" alt="" width="64" height="64">
+<p class="kicker">iPhone·iPad 앱</p>
+<h1>LinguaCruise 지원</h1>
+<p class="lead">LinguaCruise는 Safari에서 외국어 웹페이지를 제자리에서 번역하는 무료 앱입니다. 앱 안에 Safari 확장 프로그램이 들어 있고, 계정과 광고, 앱 내 구입이 없습니다.</p>
+<nav aria-label="바로 가기"><a href="#contact">문의</a><a href="privacy/">개인정보 처리방침</a><a href="#en" lang="en">English</a></nav>
+</header>
+
+<section>
+<h2>처음 켜기</h2>
+<ol role="list">
+<li>iPhone이나 iPad의 <b>설정 → 앱 → Safari → 확장 프로그램</b>에서 <b>LinguaCruise</b>를 켭니다. Safari 프로필을 쓰면 그 프로필에서도 허용합니다.</li>
+<li>Safari에서 번역할 페이지를 엽니다. 주소 옆의 <b>페이지 메뉴</b>를 누르고 <b>LinguaCruise</b>를 고릅니다.</li>
+<li>Safari가 이 사이트의 접근을 물으면 허용합니다. 처음 설정에서는 메뉴가 열리면 바로 한국어로 번역합니다.</li>
+</ol>
+<p>다른 언어로 읽으려면 메뉴에서 번역 언어를 고르세요. <b>기본으로 지정</b>을 누르면 다음 페이지에도 적용됩니다.</p>
+</section>
+
+<section>
+<h2>원문과 비교하기</h2>
+<p>번역한 뒤 LinguaCruise 메뉴에서 <b>원문 비교</b>와 <b>번역문 보기</b>로 바꿔 볼 수 있습니다. <b>번역 종료</b>를 누르면 원문으로 돌아갑니다. 원문 비교는 기기에서 번역했을 때 쓸 수 있습니다.</p>
+</section>
+
+<section>
+<h2>번역이 안 될 때</h2>
+<ul role="list">
+<li><b>메뉴에 LinguaCruise가 없을 때:</b> 위의 순서대로 확장 프로그램이 켜져 있는지 확인하고, 페이지를 다시 열어 주세요.</li>
+<li><b>언어 팩이 필요하다고 나올 때:</b> 앱의 <b>Apple 언어 팩</b> 탭에서 원문과 번역 언어를 고르고 <b>언어 팩 준비</b>를 누르세요. 준비한 뒤 페이지에서 다시 번역합니다.</li>
+<li><b>번역할 본문을 찾지 못할 때:</b> 웹페이지의 이미지 속 글자와 PDF, 입력칸에 적은 값은 번역하지 않습니다.</li>
+<li><b>페이지와 연결이 끊겼을 때:</b> <b>다시 연결</b>을 누르세요. 계속되면 새 탭에서 페이지를 열어 주세요.</li>
+<li><b>일부만 번역될 때:</b> 다른 사이트의 화면이 안에 들어 있는 페이지일 수 있습니다. <b>접근 허용 후 번역</b>이 보이면 적힌 사이트를 확인하고 누르세요.</li>
+</ul>
+</section>
+
+<section>
+<h2>모든 탭을 자동으로 번역하기</h2>
+<p>LinguaCruise 메뉴의 톱니바퀴를 누르고 <b>모든 탭 자동 번역</b>을 켠 뒤 웹사이트 접근을 허용합니다. 열린 탭과 새 페이지를 기기에서 번역합니다. 비공개 탭은 제외합니다. 같은 스위치를 끄면 멈춥니다.</p>
+</section>
+
+<section>
+<h2>다른 앱의 화면 번역하기</h2>
+<p>단축어를 한 번 만들어 두면 다른 앱의 스크린샷을 바로 번역할 수 있습니다.</p>
+<ol role="list">
+<li><b>단축어</b> 앱에서 새 단축어를 만들고 <b>스크린샷 찍기</b> 동작을 추가합니다.</li>
+<li>바로 아래에 LinguaCruise의 <b>화면 번역</b> 동작을 추가하고 저장합니다.</li>
+<li>iPhone은 <b>설정 → 손쉬운 사용 → 터치 → 뒷면 탭 → 이중 탭</b>에서 그 단축어를 고릅니다. iPad는 제어 센터를 편집해 <b>단축어</b> 제어 항목을 넣고 그 단축어를 고릅니다.</li>
+<li>처음 실행할 때 이미지 공유를 물으면 <b>항상 허용</b>을 누릅니다.</li>
+</ol>
+<p>단축어 없이 앱의 <b>화면 번역</b> 탭에서 <b>스크린샷 고르기</b>를 눌러도 됩니다. 이미지는 기기에서만 처리하고 저장하지 않습니다. 화면 캡처를 막는 앱은 번역할 수 없습니다.</p>
+</section>
+
+<section>
+<h2>온라인 번역 켜고 끊기</h2>
+<p>온라인 번역은 처음에는 꺼져 있습니다. MyMemory, Microsoft Azure, DeepL 가운데 직접 연결한 서비스만 씁니다.</p>
+<h3>켜기</h3>
+<ol role="list">
+<li>Azure와 DeepL은 앱의 <b>번역기</b> 탭에서 서비스를 누르고 본인의 API 키를 먼저 저장합니다. MyMemory는 키가 필요 없습니다.</li>
+<li>Safari의 LinguaCruise 메뉴에서 <b>온라인 번역</b> 아래의 서비스를 누릅니다.</li>
+<li>안내를 읽고 <b>사용하기</b>를 누릅니다. 동의는 서비스마다 한 번 받습니다. 앱의 텍스트 번역은 따로 묻습니다.</li>
+</ol>
+<p>온라인 번역에 연결하면 <b>모든 탭 자동 번역</b>이 꺼지고 스위치도 보이지 않습니다. 메뉴에서 <b>자동</b>을 고르면 스위치가 다시 나오니 그때 켜세요.</p>
+<h3>무엇을 보내나요?</h3>
+<p>연결한 뒤에는 번역 버튼을 누를 때마다 페이지에 표시된 글과 언어 정보를 그 서비스로 보내고, 다시 묻지 않습니다. 스크롤해야 보이는 글도 포함됩니다. 처음부터 켜져 있는 <b>LinguaCruise를 열면 바로 번역</b>을 끄지 않으면 메뉴를 열기만 해도 보냅니다. 비공개 탭은 항상 기기에서 번역합니다. 개인정보나 기밀이 있는 페이지는 기기 내 번역을 사용하세요. 자세한 내용은 <a href="privacy/">개인정보 처리방침</a>에 있습니다.</p>
+<h3>끊기</h3>
+<p>Safari의 LinguaCruise 메뉴에서 톱니바퀴를 누르고 <b>번역기 연결</b>에서 서비스를 고른 뒤 <b>연결 끊기</b>를 누릅니다. 앱의 텍스트 번역은 <b>확인 없이 번역</b>을 끄면 다시 묻습니다. 저장한 키는 앱의 <b>번역기</b> 탭에서 서비스 옆 열쇠 버튼을 누르고 <b>이 기기에서 키 삭제</b>로 지웁니다.</p>
+</section>
+
+<section>
+<h2>지원하는 기기와 언어</h2>
+<ul role="list">
+<li><b>기기:</b> iOS 26 이상의 iPhone, iPadOS 26 이상의 iPad</li>
+<li><b>내장 번역:</b> 한국어, 영어, 덴마크어, 일본어, 중국어(간체). 언어 팩이 필요 없습니다.</li>
+<li><b>Apple 번역:</b> 그 밖의 언어에 씁니다. 지원하는 언어 조합은 기기와 OS에 따라 다릅니다.</li>
+<li><b>앱 화면:</b> 한국어</li>
+</ul>
+<p>AI 번역은 틀릴 수 있으니 중요한 정보는 원문도 확인하세요.</p>
+</section>
+
+<section id="contact">
+<h2>문의</h2>
+<p><a class="mail" href="mailto:k2dydwl@gmail.com?subject=LinguaCruise">k2dydwl@gmail.com</a><br>한국어, 영어로 답합니다. 기기 이름과 OS 버전, 번역이 안 되는 페이지의 주소를 함께 적어 주세요. API 키나 민감한 원문은 보내지 마세요.</p>
+<p>LinguaCruise는 Mozilla, Translated, Microsoft, DeepL과 관계없는 별도의 앱입니다.</p>
+</section>
+
+<div class="en" id="en" lang="en">
+<h2>Support in English</h2>
+<section>
+<p>LinguaCruise is a free iPhone and iPad app that translates web pages in place in Safari. It contains a Safari extension and has no account, ads or in-app purchases. The app’s interface is in Korean, so the Korean button names are shown below.</p>
+</section>
+<section>
+<h3>Turn it on</h3>
+<ol role="list">
+<li>Open <b>Settings → Apps → Safari → Extensions</b> and turn on <b>LinguaCruise</b>.</li>
+<li>Open a page in Safari, tap the page menu next to the address and choose <b>LinguaCruise</b>.</li>
+<li>Allow access to the site if Safari asks. By default, translation into Korean starts when the menu opens. You can choose another language there.</li>
+</ol>
+</section>
+<section>
+<h3>Compare or stop</h3>
+<p>In the LinguaCruise menu, <b lang="ko">원문 비교</b> shows the original, <b lang="ko">번역문 보기</b> returns to the translation and <b lang="ko">번역 종료</b> ends it. Comparing works with on-device translation.</p>
+</section>
+<section>
+<h3>If a page is not translated</h3>
+<ul role="list">
+<li>Check that the extension is on, then open the page again.</li>
+<li>If a language pack is needed, open the <b lang="ko">Apple 언어 팩</b> (Language packs) tab in the app, choose both languages and tap <b lang="ko">언어 팩 준비</b>.</li>
+<li>Text in web page images, PDFs and values you enter are not translated.</li>
+<li>If the connection to the page is lost, tap <b lang="ko">다시 연결</b> (Reconnect) or open the page in a new tab.</li>
+</ul>
+</section>
+<section>
+<h3>Translate all tabs</h3>
+<p>Tap the gear in the LinguaCruise menu, turn on <b lang="ko">모든 탭 자동 번역</b> and allow website access. Pages are translated on your device, and private tabs are skipped.</p>
+</section>
+<section>
+<h3>Translate other apps</h3>
+<p>In Shortcuts, create a shortcut with <b>Take Screenshot</b>, followed by LinguaCruise’s <b lang="ko">화면 번역</b> action. On iPhone, assign it under <b>Settings → Accessibility → Touch → Back Tap</b>. On iPad, add it to Control Center. You can also pick a screenshot in the app’s <b lang="ko">화면 번역</b> tab. Images are processed on your device and are not saved.</p>
+</section>
+<section>
+<h3>Online translation</h3>
+<p>Online translation is off at first. To connect a service, tap it under <b lang="ko">온라인 번역</b> in the Safari menu, read the notice and tap <b lang="ko">사용하기</b>. For Azure and DeepL, first save your own API key in the app’s <b lang="ko">번역기</b> tab. MyMemory needs no key.</p>
+<p>You agree once per service. After that, each time you tap Translate, the text shown on the page and the languages are sent to that service without asking again, including text you have not scrolled to. Opening the menu also sends it unless you turn off <b lang="ko">LinguaCruise를 열면 바로 번역</b>. Private tabs are always translated on your device. Use on-device translation for personal or confidential pages.</p>
+<p>Connecting an online service turns <b lang="ko">모든 탭 자동 번역</b> (translate all tabs) off and hides its switch. To get it back, choose <b lang="ko">자동</b> (Automatic) in the menu and turn the switch on again.</p>
+<p>To disconnect, tap the gear, go to <b lang="ko">번역기 연결</b>, choose the service and tap <b lang="ko">연결 끊기</b>. To delete a saved key, tap the key button next to the service in the app and choose <b lang="ko">이 기기에서 키 삭제</b>. See the <a href="privacy/">privacy policy (in Korean)</a>.</p>
+</section>
+<section>
+<h3>Devices and languages</h3>
+<p>iPhone with iOS 26 or later and iPad with iPadOS 26 or later. Built-in translation supports Korean, English, Danish, Japanese and Simplified Chinese. Other languages use Apple Translate, and the available pairs depend on your device and OS.</p>
+</section>
+<section>
+<h3>Contact</h3>
+<p><a class="mail" href="mailto:k2dydwl@gmail.com?subject=LinguaCruise">k2dydwl@gmail.com</a><br>We reply in Korean and English. Please do not send API keys or sensitive text.</p>
+<p>LinguaCruise is not affiliated with Mozilla, Translated, Microsoft or DeepL.</p>
+</section>
+</div>
+
+<footer>
+<a href="privacy/">개인정보 처리방침</a>
+<p>최근 업데이트 <time datetime="2027-01-02">2027년 1월 2일</time></p>
+</footer>
+</main>
+</body>
+</html>
